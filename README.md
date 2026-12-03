@@ -19,7 +19,7 @@ Available now on [fal.ai](https://fal.ai) with US hosting and US contracting, op
 Before a video model can enter a production workflow, companies need infrastructure, contracting, security and governance that pass internal review. fal's US-hosted Seedance 2.5 endpoints are built for exactly that. [Read more on fal.ai](https://fal.ai/seedance-2.5-us-hosting).
 
 - **US-hosted infrastructure** - Seedance 2.5 runs on fal's US-hosted infrastructure, available to companies worldwide that need their production material to stay on US infrastructure.
-- **A US contractual counterparty** - Agreements you sign with fal, a US company, so there is no separate contract with a foreign-domiciled model provider to work through procurement.
+- **A US contractual counterparty** - Agreements you sign with fal, a US company, so procurement reviews one US contract.
 - **Enterprise controls for real production** - The security and governance controls needed to bring generative media into real production environments and pass internal review.
 - **Built for studios handling sensitive material** - Work with scripts, unreleased footage, intellectual property and talent likenesses on infrastructure and terms your legal and security teams can approve.
 - **Public endpoints, no request access** - Open any endpoint in the playground or call it from the API with your fal key today.
