@@ -4,15 +4,15 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES2020+-yellow.svg)](https://nodejs.org)
 [![fal.ai](https://img.shields.io/badge/Platform-fal.ai-purple.svg)](https://fal.ai)
 
-The official API for **Seedance 2.5** - ByteDance's most advanced video generation model. Up to 30-second clips, up to 4K output, native audio, omni-modal references, and video editing and extension in one model.
+The official API for **[Seedance 2.5](https://fal.ai/seedance-2.5)** - ByteDance's most advanced video generation model. Up to 30-second clips, up to 4K output, native audio, omni-modal references, and video editing and extension in one model.
 
 Available now on [fal.ai](https://fal.ai) with US hosting and US contracting, open to companies worldwide.
 
-> **[Get Started](https://fal.ai/models/bytedance/seedance-2.5/us/text-to-video)** - Try Seedance 2.5 directly on fal.ai. Learn more about [Seedance 2.5 on US-hosted infrastructure](https://fal.ai/seedance-2.5-us-hosting).
+> **[Get Started with Seedance 2.5](https://fal.ai/seedance-2.5)** - See examples, specs and pricing for Seedance 2.5 on fal.ai, or [open the playground](https://fal.ai/models/bytedance/seedance-2.5/us/text-to-video).
 
 ## What is Seedance 2.5?
 
-Seedance 2.5 is ByteDance's state-of-the-art video generation model, available as a text to video API, image to video API and reference to video API through [fal.ai](https://fal.ai). It generates 4 to 30-second clips from 480p up to 4K, with synchronized sound effects, ambient audio and lip-synced speech. Reference to video accepts up to 30 images, 10 videos and 10 audio files in one request, and can also edit or extend an existing video. Draft mode lets you preview a shot cheaply at 480p, then complete the same shot at 1080p or 4K.
+[Seedance 2.5](https://fal.ai/seedance-2.5) is ByteDance's state-of-the-art video generation model, available as a text to video API, image to video API and reference to video API through [fal.ai](https://fal.ai). It generates 4 to 30-second clips from 480p up to 4K, with synchronized sound effects, ambient audio and lip-synced speech. Reference to video accepts up to 30 images, 10 videos and 10 audio files in one request, and can also edit or extend an existing video. Draft mode lets you preview a shot cheaply at 480p, then complete the same shot at 1080p or 4K.
 
 ## Why Seedance 2.5 on US-Hosted Infrastructure?
 
@@ -612,8 +612,8 @@ Complete runnable examples in Python and JavaScript:
 
 ## Resources
 
+- [Seedance 2.5 on fal.ai](https://fal.ai/seedance-2.5) - Overview, examples, specs and pricing
 - [Seedance 2.5 on US-hosted infrastructure](https://fal.ai/seedance-2.5-us-hosting) - US hosting, contracting and enterprise controls
-- [Seedance 2.5 on fal.ai](https://fal.ai/seedance-2.5) - Overview, examples and specs
 - [Seedance 2.5 Playground](https://fal.ai/models/bytedance/seedance-2.5/us/text-to-video) - Try it in the browser
 - [fal.ai Documentation](https://docs.fal.ai) - Platform docs
 - [Python Client](https://docs.fal.ai/clients/python) - `fal-client` reference
